@@ -2,6 +2,12 @@
 
 **Cube Runner 3D** is a level-based 3D obstacle course game developed in **Unity**. Players control a cube and navigate through a series of challenging levels, avoiding obstacles to reach the end. The game is fast-paced and designed to test timing and reflexes.
 
+## 🎮 Play the Game Live 🔗
+
+Try the game now by clicking the link below:
+
+👉 [**Play Cube Runner**](https://play.unity.com/en/games/3f09b28b-c4e7-4f80-b1f9-5c3092dd161a/cube-runner) 👈
+
 ## 🎮 Gameplay
 
 - Move left and right to dodge obstacles.
